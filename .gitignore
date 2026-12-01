@@ -1,0 +1,19 @@
+# Netlify
+.netlify
+**/.netlify
+
+# Android Studio / Gradle
+app-android/.gradle/
+app-android/build/
+app-android/*/build/
+app-android/.idea/
+app-android/local.properties
+*.apk
+*.aab
+*.iml
+
+# Arduino / Temporales
+firmware/**/build/
+*.log
+.DS_Store
+Thumbs.db

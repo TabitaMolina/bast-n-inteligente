@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "665508889303",
+    "project_id": "device-streaming-3ccc250a",
+    "storage_bucket": "device-streaming-3ccc250a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665508889303:android:19052e694f15bc845f2692",
+        "android_client_info": {
+          "package_name": "com.tabita.baston"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBugSt30wYKNZqP-oCL_V3z63fjcfxGycA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665508889303:android:2240df3c7d9af4925f2692",
+        "android_client_info": {
+          "package_name": "com.tabita.baston.wear"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBugSt30wYKNZqP-oCL_V3z63fjcfxGycA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

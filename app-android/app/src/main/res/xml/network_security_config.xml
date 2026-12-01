@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <!-- Confiar en los certificados del sistema (DigiCert, ISRG, Google, Firebase, AWS) -->
+            <certificates src="system" />
+            <certificates src="@raw/ca" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
